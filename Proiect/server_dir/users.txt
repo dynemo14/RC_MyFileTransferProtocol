@@ -1,0 +1,9 @@
+admin:adminpass:W
+student:studentpass:W
+profesor:catedra123:W
+hacker:123456:W
+guest:guest:W
+alin:alabala:W
+ana:parolamea:W
+x:123abc:W
+anne:parolamea:W
